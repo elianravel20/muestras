@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carrito | NICOLA</title>
+  <meta name="description" content="Tu carrito de compras en NICOLA.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carrito | NICOLA">
+  <meta property="og:description" content="Tu carrito de compras en NICOLA.">
+  <meta property="og:image" content="img/imagen-1.jpg">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="index.html" class="marca" aria-label="NICOLA, ir al inicio">NICOLA</a>
+      <a href="carrito.html" class="carrito-icono" data-carrito-enlace aria-label="Ver carrito">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+        <span class="carrito-icono__cantidad" data-carrito-cantidad data-vacio>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="principal" class="pagina">
+    <div class="contenedor contenedor--angosto">
+      <h1>Tu carrito</h1>
+      <div id="carrito"></div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Muestra hecha para Nicola.</p>
+    </div>
+  </footer>
+
+  <script src="productos.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/carrito.js" defer></script>
+</body>
+</html>

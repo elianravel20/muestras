@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pago | NICOLA</title>
+  <meta name="description" content="Finalizá tu compra en NICOLA.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pago | NICOLA">
+  <meta property="og:description" content="Finalizá tu compra en NICOLA.">
+  <meta property="og:image" content="img/imagen-1.jpg">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="index.html" class="marca" aria-label="NICOLA, ir al inicio">NICOLA</a>
+      <a href="carrito.html" class="carrito-icono" data-carrito-enlace aria-label="Ver carrito">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+        <span class="carrito-icono__cantidad" data-carrito-cantidad data-vacio>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="principal" class="pagina">
+    <div class="contenedor">
+      <h1>Finalizar compra</h1>
+      <div id="pago-vacio" class="vacio" hidden>
+        <p>No hay productos para pagar.</p>
+        <a href="index.html" class="boton">Ver productos</a>
+      </div>
+      <div class="pago__grid" id="pago-contenido">
+        <aside class="caja resumen" aria-labelledby="titulo-resumen">
+          <h2 id="titulo-resumen">Tu pedido</h2>
+          <ul class="resumen-lista" id="resumen-lista"></ul>
+          <div class="total"><span>Total</span><span id="resumen-total">$ 0</span></div>
+        </aside>
+
+        <form class="caja" id="formulario-pago" novalidate>
+          <h2>Tus datos</h2>
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="campo">
+            <label for="zona" id="etiqueta-zona">Provincia</label>
+            <select id="zona" name="zona" required>
+              <option value="">Elegí</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="direccion">Dirección</label>
+            <input id="direccion" name="direccion" type="text" autocomplete="street-address" required>
+          </div>
+
+          <button type="button" class="boton boton--grande boton--ancho" id="pagar">Pagar ahora</button>
+          <div class="pago-seguro">
+        <ul class="medios-pago" aria-label="Medios de pago">
+          <li><svg role="img" aria-label="Visa" viewBox="0 0 64 40" width="64" height="40"><rect x=".5" y=".5" width="63" height="39" rx="6" fill="#fff" stroke="#d9d4cb"/><text x="32" y="26.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="900" font-style="italic" fill="#1a1f71" letter-spacing=".5">VISA</text></svg></li>
+          <li><svg role="img" aria-label="Mastercard" viewBox="0 0 64 40" width="64" height="40"><rect x=".5" y=".5" width="63" height="39" rx="6" fill="#fff" stroke="#d9d4cb"/><circle cx="26" cy="20" r="11" fill="#eb001b"/><circle cx="38" cy="20" r="11" fill="#f79e1b"/><path d="M32 10.8a11 11 0 0 1 0 18.4 11 11 0 0 1 0-18.4Z" fill="#ff5f00"/></svg></li>
+          <li><svg role="img" aria-label="Mercado Pago" viewBox="0 0 64 40" width="64" height="40"><rect x=".5" y=".5" width="63" height="39" rx="6" fill="#009ee3" stroke="#009ee3"/><text x="32" y="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#fff">mercado</text><text x="32" y="29" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#fff">pago</text></svg></li>
+        </ul>
+            <p>Pagá seguro con tarjeta o Mercado Pago.</p>
+          </div>
+          <p class="aviso" id="aviso-demo" role="status" hidden>Modo demostración: acá se conecta el pago con tarjeta o Mercado Pago.</p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Muestra hecha para Nicola.</p>
+    </div>
+  </footer>
+
+  <script src="productos.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/pago.js" defer></script>
+</body>
+</html>
